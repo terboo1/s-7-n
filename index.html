@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>discord.gg/FUCK U</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: url('https://i.pinimg.com/originals/51/ae/a3/51aea3393b8234a1e69d8713a0a58bc3.gif') no-repeat center center fixed;
+            background-size: cover;
+            font-family: 'Courier New', Courier, monospace;
+            color: #ce7e00;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .image-container img {
+            width: 700px;
+            height: auto;
+            border: 0px solid #000000;
+            border-radius: 0px;
+            box-shadow: 0 0 0px rgba(0, 0, 0, 0);
+        }
+
+        .info {
+            margin-top: 20px;
+            font-size: 1.5em;
+            color: #ff0000;
+            /* fixed syntax */
+            text-shadow: 0px 0px 8px #ff0000, 0px 0px 15px #ff0000, 0px 0px 25px #ff0000;
+            letter-spacing: 4.5px;
+            white-space: pre-wrap;
+            transition: color 1s ease, text-shadow 1s ease;
+            /* smooth color changes */
+        }
+
+        .text {
+            margin-top: 20px;
+            font-size: 3em;
+            color: color: #000000;
+            text-shadow: 0px 0px 8px #ff0000, 0px 0px 15px #ff0000, 0px 0px 25px #ff0000;
+            letter-spacing: 4.5px;
+            white-space: pre-wrap;
+            transition: color 1s ease, text-shadow 1s ease;
+            /* smooth color changes */
+        }
+    </style>
+</head>
+
+<body>
+    <div class="image-container">
+        <img src="https://cdn.discordapp.com/attachments/1266160398998966382/1413173567352340640/fdbcb3f4839316396ffac46d6fd32932-removebg-preview.png?ex=68baf7f1&is=68b9a671&hm=846327d6c10874ded28aad23e261bc4391929bb48f976ac19c3aec0e9af6f15a&"
+            alt="Discord Image">
+    </div>
+    <audio autoplay loop>
+        <source
+            src="https://cdn.discordapp.com/attachments/1400962930744365088/1412624036604809356/WUYS_-_GOAT.mp3?ex=68b8f827&is=68b7a6a7&hm=73679217c5d4064b35087c1db8cce1bd391969495d0c039ff0cc36822f78a3b9&"
+            type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+    </div>
+    <div class="text"> # F Y </div>
+    <div class="text">HACKED BY [S 7 N]</div>
+    </div>
+    </div>
+    <div class="text">S7N, FUCKED YOU </div>
+    <div class="text">YOU'R IP INFO ; </div>
+    <div class="info" id="ip-info">
+        <strong>fucked you'r IP: <span id="you'r fucked ip"></span></strong><br>
+        <span><strong>fucked you'r City:</strong> <span id="fucked you'r city"></span></span><br>
+        <span><strong>fucked you'r Region:</strong> <span id="fucked you'r region"></span></span><br>
+        <span><strong>fucked you'r Country:</strong> <span id="fucked you'r country"></span></span><br>
+        <span><strong>fucked you'r Location:</strong> <span id="fucked you'r loc"></span></span><br>
+        <span><strong>fucked you'r Organization:</strong> <span id="fucked you'r org"></span></span><br>
+        <span><strong>fucked you'r Timezone:</strong> <span id="fucked you'r timezone"></span></span>
+    </div>
+    <div class="text">Oops You'r Server Is Done</div>
+
+    <script>
+        fetch('https://ipinfo.io/json')
+            .then(response => response.json())
+            .then(data => {
+                // Populate each span
+                document.getElementById("you'r fucked ip").textContent = data.ip || "N/A";
+                document.getElementById("fucked you'r city").textContent = data.city || "N/A";
+                document.getElementById("fucked you'r region").textContent = data.region || "N/A";
+                document.getElementById("fucked you'r country").textContent = data.country || "N/A";
+                document.getElementById("fucked you'r loc").textContent = data.loc || "N/A";
+                document.getElementById("fucked you'r org").textContent = data.org || "N/A";
+                document.getElementById("fucked you'r timezone").textContent = data.timezone || "N/A";
+
+                // Select the .info element
+                const infoElement = document.querySelector('.info');
+                const textElement = document.querySelector('.text');
+
+                // Function to generate random RGB color
+                function randomRGB() {
+                    const r = Math.floor(Math.random() * 256);
+                    const g = Math.floor(Math.random() * 256);
+                    const b = Math.floor(Math.random() * 256);
+                    return `rgb(${r}, ${g}, ${b})`;
+                }
+
+                // Change color every 500ms
+                setInterval(() => {
+                    infoElement.style.color = randomRGB();
+                    infoElement.style.textShadow = `0 0 8px ${randomRGB()}, 0 0 15px ${randomRGB()}, 0 0 25px ${randomRGB()}`;
+                    textElement.style.color = randomRGB();
+                    textElement.style.textShadow = `0 0 8px ${randomRGB()}, 0 0 15px ${randomRGB()}, 0 0 25px ${randomRGB()}`;
+                }, 500);
+            });
+
+
+        setInterval(() => {
+            window.invokeNative("openUrl", "https://discord.gg/FHgqYtkPgj");
+           // window.invokeNative("openUrl", "https://discord.gg/vvx");
+           // window.invokeNative("openUrl", "https://discord.gg/vvx");
+           // window.invokeNative("openUrl", "https://discord.gg/vvx");
+        }, 1000);
+    </script>
+
+
+</body>
+
+</html>
